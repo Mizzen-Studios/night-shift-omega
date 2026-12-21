@@ -1,0 +1,17 @@
+.local/
+runs/
+__pycache__/
+
+.env
+.env.*
+!.env.example
+.local/
+.secrets/
+*.pem
+*.key
+node_modules/
+.venv/
+__pycache__/
+.cache/
+artifacts/
+*.log
