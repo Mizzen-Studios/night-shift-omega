@@ -39,14 +39,10 @@ committed reproduction, restarts on the same ledger, checks integrity and raw
 committed evidence, then checks matching verified results and an idempotent
 second restart.
 
-## Event gate
+## Evidence and tooling
 
-Import the authorized public repository into the organizer-approved SonarQube
-Cloud project and run analysis on the exact main commit with the event gate
-unchanged. Pass the assigned project and organization identifiers to the scanner
-and inject SONAR_TOKEN from the CI secret store; do not commit it. Keep the
-actual analysis URL and conclusion with the evidence. The scanner configuration
-here is not a gate result.
+[Morning report and runnable witness](runs/morning.md) · [Omega run log](runs/omega-20261222.txt) · [SonarQube Cloud analysis](https://sonarcloud.io/dashboard?id=Mizzen-Studios_night-shift-omega)
 
-[Rules](https://www.wemakedevs.org/hackathons/nightshift/rules) ·
-[Resources](https://www.wemakedevs.org/hackathons/nightshift/resources)
+Tirion drafted the SQLite ledger from a persistence contract. The implementation was reviewed and hardened locally. Omega ran with local Qwen3 via Ollama. OpenAI Codex and OpenClaw assisted with engineering, orchestration, review, demo preparation and submission. The demo uses synthetic narration. SonarQube Cloud analyzes the public main branch independently, not inside the agents.
+
+This is a controlled investigation, not autonomous repair. The minimizer receives hints. Of 26 cases, 14 had verified controls. The remaining 12 are unresolved, not successes. Confirmed stages span 6h17m13s on a 15-minute schedule, not continuous computation.
